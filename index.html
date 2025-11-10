@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Instal Ulang Laptop - Cepat & Aman</title>
+    <style>
+        /* Reset dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #001f3f;
+            background-color: #ffffff;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header */
+        header {
+            background-color: #001f3f;
+            color: #ffffff;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-section {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        .tagline {
+            font-size: 0.9rem;
+            color: #cccccc;
+            margin-top: 5px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+        nav ul li {
+            margin-left: 25px;
+        }
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        nav ul li a:hover {
+            color: #cccccc;
+        }
+        .cta-btn {
+            padding: 8px 15px;
+            background-color: #ffffff;
+            color: #001f3f;
+            text-decoration: none;
+            border: 2px solid #ffffff;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .cta-btn:hover {
+            background-color: #001f3f;
+            color: #ffffff;
+        }
+
+        /* Hero Section - Asimetris, dengan foto */
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 100px 0 60px;
+            background-color: #ffffff;
+        }
+        .hero-content {
+            flex: 1;
+            max-width: 50%;
+            padding-right: 50px;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            color: #001f3f;
+            line-height: 1.2;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #666666;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #001f3f;
+            color: #ffffff;
+            text-decoration: none;
+            border: 2px solid #001f3f;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .btn:hover {
+            background-color: #ffffff;
+            color: #001f3f;
+        }
+        .hero-image {
+            flex: 1;
+            text-align: right;
+            position: relative;
+        }
+        .hero-image img {
+            max-width: 80%;
+            height: auto;
+            border: 5px solid #001f3f;
+            box-shadow: 5px 5px 0px #cccccc;
+        }
+
+        /* Services Section - Dengan Foto */
+        .services {
+            background-color: #f9f9f9;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .services h2 {
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: #001f3f;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .service-item {
+            background-color: #ffffff;
+            padding: 20px;
+            border: 3px solid #001f3f;
+            text-align: center;
+            position: relative;
+        }
+        .service-photo {
+            width: 100%;
+            max-height: 140px;
+            object-fit: cover;
+            border: 2px solid #001f3f;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+        .service-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #001f3f;
+        }
+        .service-item p {
+            color: #666666;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+        .service-item ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin: 0 auto;
+            max-width: 200px;
+        }
+        .service-item ul li {
+            margin-bottom: 5px;
+            color: #001f3f;
+            font-size: 0.9rem;
+        }
+        .service-item ul li:before {
+            content: "• ";
+            color: #001f3f;
+        }
+
+        /* Reasons Section */
+        .reasons {
+            padding: 60px 0;
+            background-color: #ffffff;
+            text-align: center;
+        }
+        .reasons h2 {
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: #001f3f;
+        }
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .reason-item {
+            background-color: #f9f9f9;
+            padding: 25px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            text-align: left;
+        }
+        .reason-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #001f3f;
+        }
+        .reason-item p {
+            color: #666666;
+            font-size: 0.95rem;
+        }
+
+        /* Contact Section - Mirip Gambar */
+        .contact {
+            background-color: #001f3f;
+            color: #ffffff;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .contact h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+        .contact .divider {
+            width: 60px;
+            height: 4px;
+            background-color: #4b4bff;
+            margin: 0 auto 40px;
+        }
+        .contact-container {
+            display: flex;
+            gap: 50px;
+            justify-content: center;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+        .contact-info {
+            flex: 1;
+            min-width: 250px;
+            text-align: left;
+        }
+        .contact-info p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1rem;
+        }
+        .contact-info i {
+            font-size: 1.2rem;
+        }
+        .contact-form {
+            flex: 1;
+            min-width: 300px;
+            max-width: 400px;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 2px solid rgba(255,255,255,0.2);
+            background-color: rgba(255,255,255,0.05);
+            color: #ffffff;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+        .contact-form textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #4b4bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            font-size: 1rem;
+        }
+        .submit-btn:hover {
+            background-color: #3a3ad6;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #001f3f;
+            color: #ffffff;
+            padding: 30px 0;
+            text-align: center;
+        }
+        footer p {
+            margin-bottom: 10px;
+        }
+        .social-links a {
+            color: #ffffff;
+            margin: 0 15px;
+            text-decoration: underline;
+            font-weight: 500;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-content {
+                max-width: 100%;
+                padding-right: 0;
+                margin-bottom: 30px;
+            }
+            .hero-image {
+                text-align: center;
+            }
+            .hero-image img {
+                max-width: 70%;
+            }
+            .service-grid,
+            .reasons-grid,
+            .contact-container {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+            }
+            .contact-info {
+                text-align: center;
+            }
+            nav ul {
+                display: none;
+            }
+            .logo-section {
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo-section">
+                    <div class="logo">LaptopFix Pro</div>
+                    <div class="tagline">Solusi Cepat untuk Laptop Anda</div>
+                </div>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#reasons">Reasons</a></li>
+                    <li><a href="#contact" class="cta-btn">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Instal Ulang Laptop Cepat, Aman & Bergaransi</h1>
+                <p>Kami menyediakan jasa instal ulang laptop profesional untuk mengembalikan performa laptop Anda seperti baru. Cepat, aman, dan terpercaya.</p>
+                <a href="#contact" class="btn">Pesan Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Kami -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Layanan Kami</h2>
+            <div class="service-grid">
+                <div class="service-item">
+                    <img src="asset/instalulang2.jpg" alt="Instal Ulang OS" class="service-photo">
+                    <h3>Instal Ulang OS</h3>
+                    <p>Instal ulang Windows atau macOS dengan data backup aman. Pastikan laptop Anda bebas dari virus dan berjalan optimal.</p>
+                    <ul>
+                        <li>Backup data lengkap</li>
+                        <li>Instalasi bersih</li>
+                        <li>Update driver otomatis</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <img src="asset/instalulang 1.jpg" alt="Optimasi Performa" class="service-photo">
+                    <h3>Optimasi Performa</h3>
+                    <p>Cleaning software, update driver, dan tuning sistem untuk kecepatan maksimal.</p>
+                    <ul>
+                        <li>Cleaning junk files</li>
+                        <li>Defrag hard drive</li>
+                        <li>Tuning registry</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+    <img src="asset/instalulang3.jpg" alt="Paket Instal Ulang Lengkap" class="service-photo">
+    <h3>Paket Instal Ulang Lengkap</h3>
+    <p>Solusi all-in-one: instal ulang bersih + optimasi + aplikasi dasar siap pakai.</p>
+    <ul>
+        <li>Windows 10/11 original</li>
+        <li>Driver lengkap & update</li>
+        <li>Aplikasi wajib (Office, browser, PDF)</li>
+    </ul>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alasan Memilih Kami -->
+    <section id="reasons" class="reasons">
+        <div class="container">
+            <h2>Kenapa Ribuan Pelanggan Setia?</h2>
+            <div class="reasons-grid">
+                <div class="reason-item">
+                    <h3>⏱️ Cepat & Efisien</h3>
+                    <p>Pekerjaan selesai dalam 1-2 jam — tanpa harus menunggu berhari-hari.</p>
+                </div>
+                <div class="reason-item">
+                    <h3>🔒 Data Selalu Aman</h3>
+                    <p>Kami backup semua file penting Anda sebelum proses dimulai — tidak ada risiko hilang.</p>
+                </div>
+                <div class="reason-item">
+                    <h3>💰 Harga Jelas & Murah</h3>
+                    <p>Tidak ada biaya tersembunyi. Mulai dari Rp150.000 saja — sesuai budget Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -: Dark BG + Form + Info Kontak -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Siap Kembali Produktif?</h2>
+            <div class="divider"></div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <p><span style="color: #ff6b6b;">📍</span> Jl. Kamboja No. 1, Jakarta</p>
+                    <p><span style="color: #4ecdc4;">📞</span> <a href="tel:+628123456789" style="color: #4ecdc4; text-decoration: none;">+62 812-3456-789</a></p>
+                    <p><span style="color: #ffbe76;">💬</span> <a href="https://wa.me/628123456789" target="_blank" style="color: #ffbe76; text-decoration: none;">Chat via WhatsApp</a></p>
+                    <p><span style="color: #a29bfe;">✉️</span> info@laptopfixpro.com</p>
+                </div>
+                <div class="contact-form">
+                    <form action="#" method="POST" onsubmit="alert('Permintaan Anda telah dikirim! Kami akan segera menghubungi Anda.'); return false;">
+                        <input type="text" placeholder="Nama" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Deskripsi masalah laptopmu..." required></textarea>
+                        <button type="submit" class="submit-btn">Kirim Permintaan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 LaptopFix Pro. Semua Hak Dilindungi.</p>
+            <div class="social-links">
+                <a href="https://wa.me/628123456789">WhatsApp</a>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
